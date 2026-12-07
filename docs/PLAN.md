@@ -427,6 +427,10 @@ rather than shared (decision 3 in section 13).
 
 ### Part B: otterandmosey.com changes (`website/`)
 
+> 7 December 2026: the Princess Ball is coming to the site too, so the website changes are now
+> planned for three games in [website/docs/PLAN-new-games.md](../../../../website/docs/PLAN-new-games.md).
+> Part A above is unchanged.
+
 - **`src/catalogue.mjs`:** add the second game. Each entry also gets its own source folder, card
   art, card tag and background scenes. Card tags: "Times tables · Ages 7–9".
 - **`scripts/build.mjs`:** it assumes one game today (`games[0]` and a single game folder). Rework
