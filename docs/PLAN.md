@@ -384,6 +384,10 @@ the shared pieces can be pulled into an "Otter & Mosey kit" later if a third gam
 
 ## 11. Web version (after iOS is finished)
 
+> For implementation, follow the [current three-game migration plan](../../../../website/docs/PLAN-new-games.md#prehistoric-times).
+> It expands the port below, records how to handle the two M7 loose ends and covers both
+> website launches. The November outline below is retained for its original design decisions.
+
 Planned on 22 November 2026. **Start once M7 is done and the iOS work is committed**, so the
 port happens once, against a finished core. Published at
 `https://otterandmosey.com/play/prehistoric-times/`, alongside Lost Islands, with a detail page
@@ -429,7 +433,7 @@ rather than shared (decision 3 in section 13).
 
 > 7 December 2026: the Princess Ball is coming to the site too, so the website changes are now
 > planned for three games in [website/docs/PLAN-new-games.md](../../../../website/docs/PLAN-new-games.md).
-> Part A above is unchanged.
+> The shared plan also expands Part A with the full scene list, audio checks and release criteria.
 
 - **`src/catalogue.mjs`:** add the second game. Each entry also gets its own source folder, card
   art, card tag and background scenes. Card tags: "Times tables · Ages 7–9".

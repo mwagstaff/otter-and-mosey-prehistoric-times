@@ -9,6 +9,11 @@ network calls. A web version follows once the iOS game is finished.
 
 **The game design and milestones are in [docs/PLAN.md](docs/PLAN.md).**
 
+For M8, see the [shared web migration plan](../../../website/docs/PLAN-new-games.md#prehistoric-times)
+for the browser port, song timing, playthroughs and website rollout.
+
+A [local browser preview](../../../website/docs/WEB-PREVIEW.md) is available for playtesting. The full web port is in progress.
+
 ## Status
 
 **The iOS game is built (M0 to M7): all six zones, the finale, the rewards and the grown-ups'
